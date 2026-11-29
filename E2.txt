@@ -1,0 +1,2 @@
+Peak Channel Doping: 2.71*10^18cm−3(ptype/acceptor)
+Channel Length: 0.075 μm (75 nm)
