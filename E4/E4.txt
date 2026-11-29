@@ -1,0 +1,2 @@
+At Vgs=3 V, the drain current changes by approximately 2.6% for the 1 nm interface refinement and 3.7% for the 0.3 nm refinement, with respect to the unrefined mesh. The curves are close to each other, indicating that the solution is becoming stable with mesh refinement.
+We consider 0.3nm mesh is converged because further refinement from 1 nm to 0.3 nm produces only a small change in drain current. The 1 nm and 0.3 nm curves are very close, indicating that the simulation result has become nearly independent of the mesh size.
