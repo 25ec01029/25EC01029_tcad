@@ -1,0 +1,4 @@
+The final mesh has: 
+    4896 points.
+    9548 elements.
+      12 regions.
